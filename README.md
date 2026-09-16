@@ -1,9 +1,20 @@
+---
+title: Qubeessaa AI
+emoji: 🔤
+colorFrom: purple
+colorTo: blue
+sdk: docker
+pinned: false
+license: mit
+short_description: Free AI-powered Afaan Oromo spell and grammar checker
+---
+
 # Qubeessaa AI — Afaan Oromo Spell & Grammar Checker
 
 A free, AI-assisted spell checker and grammar checker for **Afaan Oromo** (Oromiffa),
 the language of the Oromo people, written in the **Qubee** Latin alphabet.
 
-**Live app:** https://qubeessaa-ai.up.railway.app
+**Live app:** https://wisht-qubeessaa-ai.hf.space
 
 ---
 
@@ -62,12 +73,12 @@ All endpoints are rate-limited (100 req/min per IP). Versioned JSON API:
 | `GET`  | `/api/v1/health` | Liveness probe (vocab size, ML flag, rate limiter type) |
 | `GET`  | `/api/v1/stats` | Internal metrics (vocab, n-grams, cache, feedback count) |
 
-Interactive docs: https://qubeessaa-ai.up.railway.app/api/docs
+Interactive docs: https://wisht-qubeessaa-ai.hf.space/api/docs
 
 ### Example
 
 ```bash
-curl -X POST https://qubeessaa-ai.up.railway.app/api/v1/check \
+curl -X POST https://wisht-qubeessaa-ai.hf.space/api/v1/check \
   -H "Content-Type: application/json" \
   -d '{"text": "Ani bishan dhuguu fedh"}'
 ```

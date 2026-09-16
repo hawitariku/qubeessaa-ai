@@ -1,6 +1,6 @@
 # Qubeessaa AI — API Reference
 
-**Base URL:** `https://qubeessaa-ai.up.railway.app`
+**Base URL:** `https://wisht-qubeessaa-ai.hf.space`
 
 All endpoints are rate-limited to **100 requests per minute per IP**.  
 Rate limiting uses Redis when `REDIS_URL` is set, in-memory otherwise.
@@ -280,7 +280,7 @@ All endpoints return standard HTTP error codes with a JSON body:
 ```python
 import requests
 
-BASE = "https://qubeessaa-ai.up.railway.app"
+BASE = "https://wisht-qubeessaa-ai.hf.space"
 
 # Spell-check
 resp = requests.post(f"{BASE}/api/v1/check", json={"text": "Ani bishan fedh"})
@@ -304,7 +304,7 @@ requests.post(f"{BASE}/api/v1/feedback", json={
 ### JavaScript (fetch)
 
 ```javascript
-const BASE = "https://qubeessaa-ai.up.railway.app";
+const BASE = "https://wisht-qubeessaa-ai.hf.space";
 
 const resp = await fetch(`${BASE}/api/v1/check`, {
   method: "POST",
@@ -320,17 +320,17 @@ console.log(data.corrections[0].confidence);  // 68
 
 ```bash
 # Spell-check
-curl -s -X POST https://qubeessaa-ai.up.railway.app/api/v1/check \
+curl -s -X POST https://wisht-qubeessaa-ai.hf.space/api/v1/check \
   -H "Content-Type: application/json" \
   -d '{"text":"Ani bishan dhuguu fedh"}' | python -m json.tool
 
 # Grammar check
-curl -s -X POST https://qubeessaa-ai.up.railway.app/api/v1/grammar \
+curl -s -X POST https://wisht-qubeessaa-ai.hf.space/api/v1/grammar \
   -H "Content-Type: application/json" \
   -d '{"text":"ani bishaan dhuga"}' | python -m json.tool
 
 # Health check
-curl https://qubeessaa-ai.up.railway.app/api/v1/health
+curl https://wisht-qubeessaa-ai.hf.space/api/v1/health
 ```
 
 ---

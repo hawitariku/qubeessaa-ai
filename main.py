@@ -212,13 +212,13 @@ async def favicon():
 async def robots_txt():
     return (
         "User-agent: *\nAllow: /\n\n"
-        "Sitemap: https://qubeessaa-ai.up.railway.app/sitemap.xml"
+        "Sitemap: https://wisht-qubeessaa-ai.hf.space/sitemap.xml"
     )
 
 
 @app.get("/sitemap.xml")
 async def sitemap_xml():
-    base = "https://qubeessaa-ai.up.railway.app"
+    base = "https://wisht-qubeessaa-ai.hf.space"
     pages = [
         ("", "1.0", "weekly"),
         ("/about", "0.8", "monthly"),
@@ -576,6 +576,6 @@ async def blog_numbers(request: Request):
 if __name__ == "__main__":
     import uvicorn
 
-    port = int(os.environ.get("PORT", 8080))
+    port = int(os.environ.get("PORT", 7860))
     print(f"\n🚀 Starting Qubeessaa AI on port {port}…")
     uvicorn.run(app, host="0.0.0.0", port=port)

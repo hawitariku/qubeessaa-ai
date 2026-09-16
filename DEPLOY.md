@@ -35,13 +35,13 @@ Then in the Railway dashboard:
 | `REDIS_URL` | (set after adding Redis plugin) | See section 2 |
 
 4. Click **Deploy** — Railway builds the Docker image and starts the app
-5. Your app URL will be something like `https://qubeessaa-ai.up.railway.app`
+5. Your app URL will be something like `https://wisht-qubeessaa-ai.hf.space`
 
 ### Verify deployment
 
 ```bash
 # Health check
-curl https://qubeessaa-ai.up.railway.app/health
+curl https://wisht-qubeessaa-ai.hf.space/health
 
 # Expected response:
 # {"status":"healthy","vocabulary_size":25483,"ml_enabled":false,...}
@@ -65,7 +65,7 @@ workers). Adding Redis takes 2 minutes on Railway.
 ### Verify Redis is active
 
 ```bash
-curl https://qubeessaa-ai.up.railway.app/api/v1/health
+curl https://wisht-qubeessaa-ai.hf.space/api/v1/health
 # Look for: "rate_limiter": "redis"
 ```
 
@@ -115,7 +115,7 @@ python scripts/inject_ga4.py
 This gets all 10 blog articles indexed by Google.
 
 1. Go to [search.google.com/search-console](https://search.google.com/search-console)
-2. **Add property** → URL prefix → enter `https://qubeessaa-ai.up.railway.app`
+2. **Add property** → URL prefix → enter `https://wisht-qubeessaa-ai.hf.space`
 3. Verify ownership (easiest method: HTML tag — paste the meta tag into
    `templates/index.html` inside `<head>`)
 4. Once verified, go to **Sitemaps** → enter `sitemap.xml` → Submit
@@ -184,12 +184,12 @@ All endpoints are rate-limited (100 req/min per IP). JSON in, JSON out.
 | GET | `/api/v1/health` | Liveness probe (vocab size, ML flag, rate limiter) |
 | GET | `/api/v1/stats` | Internal metrics |
 
-Interactive docs: `https://qubeessaa-ai.up.railway.app/api/docs`
+Interactive docs: `https://wisht-qubeessaa-ai.hf.space/api/docs`
 
 ### Example: spell-check via curl
 
 ```bash
-curl -X POST https://qubeessaa-ai.up.railway.app/api/v1/check \
+curl -X POST https://wisht-qubeessaa-ai.hf.space/api/v1/check \
   -H "Content-Type: application/json" \
   -d '{"text": "Ani bishan dhuguu fedh"}'
 ```

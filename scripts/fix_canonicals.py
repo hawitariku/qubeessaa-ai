@@ -3,7 +3,7 @@ import os
 import re
 import glob
 
-BASE = "https://qubeessaa-ai.up.railway.app"
+BASE = "https://wisht-qubeessaa-ai.hf.space"
 
 patterns = [
     "templates/blog_*.html",

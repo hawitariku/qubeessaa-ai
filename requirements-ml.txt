@@ -1,0 +1,12 @@
+# ── Optional ML dependencies ──────────────────────────────────────────────
+# Install these only if you want the AfriBERTa transformer model.
+# torch requires Python <=3.11 and adds ~750 MB to the Docker image.
+# Without these the statistical spell checker works fully (USE_ML=false).
+#
+# Usage:
+#   pip install -r requirements.txt -r requirements-ml.txt
+#
+-r requirements.txt
+transformers==4.35.2
+torch==2.1.1
+sentencepiece==0.1.99
