@@ -33,3 +33,6 @@ pip install -r requirements.txt
 
 # Run the application
 python main.py
+
+License
+Distributed under the MIT License. See LICENSE for details.
